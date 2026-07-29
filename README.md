@@ -1,4 +1,4 @@
-  Classroom Notifier
+##  Classroom Notifier
 
 A full-stack web application that sends automated email notifications to students when they need to change classrooms between lectures. Never miss a classroom change again!
 
@@ -6,7 +6,7 @@ A full-stack web application that sends automated email notifications to student
 
 In colleges, students often move between different classrooms every hour. It's easy to forget which room to go to next, especially during busy lecture schedules. This app solves that problem by automatically notifying students via email about upcoming classes and room changes.
 
- ✨ Features
+## ✨ Features
 
 - ✅ **User Authentication** – Register, login, and manage your profile
 - ✅ **Timetable Management** – Add, edit, or delete classes for each day of the week
@@ -16,7 +16,7 @@ In colleges, students often move between different classrooms every hour. It's e
 - ✅ **Notification Settings** – Customize reminder timing and select active days
 - ✅ **Account Deletion** – Permanently remove account with all associated data
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology |
 |-------|------------|
